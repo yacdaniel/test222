@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+	<content-type>/page/article</content-type>
+	<display-template>/templates/web/pages/article.ftl</display-template>
+	<no-template-required/>
+	<merge-strategy>inherit-levels</merge-strategy>
+	<objectGroupId>c7b5</objectGroupId>
+	<objectId>c7b55e8e-b25c-9088-e4f4-bde708fc0e64</objectId>
+	<sections_o item-list="true">	<item>	<section_html>&lt;p&gt;test&lt;/p&gt;</section_html>
+	</item></sections_o>
+	<disabled>false</disabled>
+	<featured_b>false</featured_b>
+	<file-name>index.xml</file-name>
+	<folder-name>test</folder-name>
+	<internal-name>test</internal-name>
+	<title_t/>
+	<subject_t>est</subject_t>
+	<author_s>test</author_s>
+	<header_o item-list="true"/>
+	<left_rail_o item-list="true"/>
+	<categories_o>	<item>	<key>style</key>
+	<value_smv>Style</value_smv>
+	</item></categories_o>
+	<segments_o>	<item>	<key>guy</key>
+	<value_smv>Guy</value_smv>
+	</item>	<item>	<key>gal</key>
+	<value_smv>Gal</value_smv>
+	</item></segments_o>
+	<summary_t>test</summary_t>
+	<image_s/>
+	<createdDate>2026-06-25T17:21:47.081Z</createdDate>
+	<createdDate_dt>2026-06-25T17:21:47.081Z</createdDate_dt>
+	<lastModifiedDate>2026-06-25T17:21:47.081Z</lastModifiedDate>
+	<lastModifiedDate_dt>2026-06-25T17:21:47.081Z</lastModifiedDate_dt>
+	<date_dt>2026-06-25T06:00:00.000Z</date_dt>
+	<date_dt_tz>America/Costa_Rica</date_dt_tz>
+</page>
